@@ -1,6 +1,6 @@
 #### 1. Application setup steps
 
-  Some new line here to test blabl
+  Test for database feature
 
 This simple nodejs app starts on port 3000 and logs 1 line into elastic search which is running in a minikube cluster. Elastic endpoint configured in Pino is the es service name in Minikube.
 
